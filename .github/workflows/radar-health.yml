@@ -7,8 +7,9 @@ on:
       - '.github/workflows/radar-health.yml'
       - 'ops/health-*.mjs'
       - 'test/health-*.test.mjs'
-  schedule:
-    - cron: "7,22,37,52 * * * *"
+  # Automatic checks paused while Railway is offline. Manual runs remain available.
+  # schedule:
+  #   - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions:
